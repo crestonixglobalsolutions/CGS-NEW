@@ -1,7 +1,7 @@
 
 import softwareDev from "@/assets/services/software-development.jpg";
 import cloudComputing from "@/assets/services/cloud-computing.jpg";
-import aiMl from "@/assets/services/ai-ml.jpg";
+import aiMl from "@/assets/services/ai-ml.webp";
 import dataAnalytics from "@/assets/services/data-analytics.jpg";
 import mobileDev from "@/assets/services/mobile-development.jpg";
 import devops from "@/assets/services/devops.jpg";

@@ -47,7 +47,7 @@ export const Navbar = () => {
             <motion.div whileHover={{
             scale: 1.05
           }} className="relative">
-              <img src={logo} alt="CGS Logo" className="h-16 w-32 transition-all duration-300" />
+              <img src={logo} alt="CGS Logo" className="h-20 transition-all duration-300" />
             </motion.div>
           </Link>
 
