@@ -41,13 +41,13 @@ export const Navbar = () => {
     ease: "easeOut"
   }} className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${isScrolled ? "bg-white shadow-lg border-b border-border/50" : "bg-white"}`}>
       <nav className="container mx-auto px-4 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
             <motion.div whileHover={{
             scale: 1.05
           }} className="relative">
-              <img src={logo} alt="CGS Logo" className="h-10 w-24 transition-all duration-300" />
+              <img src={logo} alt="CGS Logo" className="h-16 w-32 transition-all duration-300" />
             </motion.div>
           </Link>
 
